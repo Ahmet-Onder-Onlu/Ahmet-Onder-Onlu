@@ -22,6 +22,11 @@ My internship experience spans database management, AI software and embedded sof
 
 ## Selected projects
 
+### [Multimodal RAG with Visual-Textual Feature Fusion](https://github.com/Ahmet-Onder-Onlu/multimodal-rag-feature-fusion) · [Paper ↗](https://github.com/Ahmet-Onder-Onlu/multimodal-rag-feature-fusion/blob/main/report/report.pdf)
+An image–text search system that fuses visual features with generated captions, then reranks the results with vision-language models. Reaches 90.4 R@1 on Flickr30k and 69.1 on COCO 5K without training. Developed with Burak Efe Koç.
+
+`PyTorch` · `CLIP / SigLIP` · `BLIP-2` · `Qwen2.5-VL` · `FAISS`
+
 ### [NutriCare](https://github.com/Ahmet-Onder-Onlu/nutricare-chatbotui) · [Try it live ↗](https://www.nutricaretek.com)
 A food–drug interaction assistant that connects conversational questions to structured database records through MCP tools. Includes source-grounded answers, direct food/drug search, verified-email authentication and organised chat history.
 
