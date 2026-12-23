@@ -27,17 +27,17 @@ A food–drug interaction assistant that connects conversational questions to st
 
 `Next.js` · `TypeScript` · `Supabase / PostgreSQL` · `Gemini` · `MCP`
 
-### [Marmara Advanced RAG Benchmark Lab](https://github.com/Ahmet-Onder-Onlu/RagMethodsBenchmark)
+### [Marmara Advanced RAG Benchmark Lab](https://github.com/Ahmet-Onder-Onlu/rag-methods-benchmark)
 An environment for comparing retrieval strategies on the same documents and questions: standard, hybrid, reranking, multi-query and hierarchical retrieval. Uses a Streamlit interface, local Ollama generation and Gemini-based evaluation, with timing and source-grounding metrics.
 
 `Python` · `Ollama` · `Chroma` · `FAISS` · `LLM-as-a-Judge`
 
-### [Transformer Training on a Supercomputer](https://github.com/Ahmet-Onder-Onlu/tubitakTransformerwithSuperComputer)
+### [Transformer Training on a Supercomputer](https://github.com/Ahmet-Onder-Onlu/tubitak-sentiment-transformer)
 Custom Transformer sentiment-classification experiments on TÜBİTAK TRUBA / ARF infrastructure. Explores distributed training with DDP and FSDP, GPU monitoring and TensorBoard logging.
 
 `PyTorch Lightning` · `CUDA` · `DDP / FSDP` · `SLURM`
 
-### [3D Path Planning](https://github.com/Ahmet-Onder-Onlu/path_planning_algorithms_3D)
+### [3D Path Planning](https://github.com/Ahmet-Onder-Onlu/path-planning-algorithms-3d)
 UAV path-planning experiments combining PRM graphs, D* Lite / Theta* global planning, trajectory smoothing and dynamic obstacle avoidance. Includes simulation outputs and comparisons between planning methods.
 
 `Python` · `Motion Planning` · `Simulation` · `Optimisation`
